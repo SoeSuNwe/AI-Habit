@@ -1,0 +1,8 @@
+{
+  "name": "ZenRoutine - AI Habit Master",
+  "description": "A sophisticated daily routine and focus tracker designed to help you master challenging tasks like English practice and Video Editing using AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
